@@ -1,0 +1,182 @@
+{
+  "metadata": {
+    "title": "Awesome DevOps & Ops Skills Collection",
+    "source": "ClawHub.ai",
+    "collected_date": "2026-03",
+    "total_skills": 80,
+    "categories": 12
+  },
+  "categories": [
+    {
+      "name": "Docker 容器化",
+      "slug": "docker",
+      "skills_count": 10,
+      "skills": [
+        {"name": "Docker Essentials", "slug": "docker-essentials", "author": "Arnarsson", "downloads": 14900, "url": "https://clawhub.ai/skills/docker-essentials"},
+        {"name": "Docker (Advanced)", "slug": "docker", "author": "ivangdavila", "downloads": 4400, "url": "https://clawhub.ai/skills/docker"},
+        {"name": "Docker Sandbox", "slug": "docker-sandbox", "author": "gitgoodordietrying", "downloads": 3000, "url": "https://clawhub.ai/skills/docker-sandbox"},
+        {"name": "Container Debug", "slug": "container-debug", "author": "gitgoodordietrying", "downloads": 2800, "url": "https://clawhub.ai/skills/container-debug"},
+        {"name": "Docker Diag", "slug": "docker-diag", "author": "mkrdiop", "downloads": 2300, "url": "https://clawhub.ai/skills/docker-diag"},
+        {"name": "Docker Ctl", "slug": "docker-ctl", "author": "Xejrax", "downloads": 2300, "url": "https://clawhub.ai/skills/docker-ctl"},
+        {"name": "Docker Compose", "slug": "docker-compose", "author": "ivangdavila", "downloads": 2000, "url": "https://clawhub.ai/skills/docker-compose"},
+        {"name": "Portainer", "slug": "portainer-skill-openclaw", "author": "Leventsoft", "downloads": 866, "url": "https://clawhub.ai/skills/portainer-skill-openclaw"},
+        {"name": "Dockerfile Generator", "slug": "dockerfile-generator", "author": "HonestQiao", "downloads": 201, "url": "https://clawhub.ai/skills/dockerfile-generator"},
+        {"name": "Sovereign Docker Wizard", "slug": "sovereign-docker-wizard", "author": "ryudi84", "downloads": 137, "url": "https://clawhub.ai/skills/sovereign-docker-wizard"}
+      ]
+    },
+    {
+      "name": "Kubernetes 编排",
+      "slug": "kubernetes",
+      "skills_count": 12,
+      "skills": [
+        {"name": "Kubernetes", "slug": "kubernetes", "author": "kcns008", "downloads": 4700, "url": "https://clawhub.ai/skills/kubernetes"},
+        {"name": "kubectl", "slug": "kubectl", "author": "ddevaal", "downloads": 2500, "url": "https://clawhub.ai/skills/kubectl"},
+        {"name": "K8s Browser", "slug": "k8s-browser", "author": "rohitg00", "downloads": 1800, "url": "https://clawhub.ai/skills/k8s-browser"},
+        {"name": "K8s Multi-cluster", "slug": "k8-multicluster", "author": "rohitg00", "downloads": 1700, "url": "https://clawhub.ai/skills/k8-multicluster"},
+        {"name": "K8s Autoscaling", "slug": "k8-autoscaling", "author": "rohitg00", "downloads": 1600, "url": "https://clawhub.ai/skills/k8-autoscaling"},
+        {"name": "K8s Certs", "slug": "k8s-certs", "author": "rohitg00", "downloads": 1600, "url": "https://clawhub.ai/skills/k8s-certs"},
+        {"name": "K8s Backup", "slug": "k8s-backup", "author": "rohitg00", "downloads": 1500, "url": "https://clawhub.ai/skills/k8s-backup"},
+        {"name": "Kubernetes DevOps", "slug": "kubernetes-devops", "author": "wpank", "downloads": 957, "url": "https://clawhub.ai/skills/kubernetes-devops"},
+        {"name": "K8s Best Practices", "slug": "k8s", "author": "ivangdavila", "downloads": 791, "url": "https://clawhub.ai/skills/k8s"},
+        {"name": "Kube-Medic", "slug": "kube-medic", "author": "tkuehn1", "downloads": 450, "url": "https://clawhub.ai/skills/kube-medic"},
+        {"name": "Docker to K8s", "slug": "neo-docker-to-k8s-manifests", "author": "kn79f9mnwqefn4a", "downloads": 166, "url": "https://clawhub.ai/skills/neo-docker-to-k8s-manifests"},
+        {"name": "Ops MCP Server", "slug": "ops-mcp-server", "author": "shaowenchen", "downloads": 48, "url": "https://clawhub.ai/skills/ops-mcp-server"}
+      ]
+    },
+    {
+      "name": "CI/CD 持续集成",
+      "slug": "cicd",
+      "skills_count": 10,
+      "skills": [
+        {"name": "GitFlow", "slug": "gitflow", "author": "okoddcat", "downloads": 3000, "url": "https://clawhub.ai/skills/gitflow"},
+        {"name": "CI/CD Pipeline", "slug": "cicd-pipeline", "author": "gitgoodordietrying", "downloads": 2500, "url": "https://clawhub.ai/skills/cicd-pipeline"},
+        {"name": "CICD Pipeline Generator", "slug": "cicd-pipeline-generator", "author": "Veeramanikandanr48", "downloads": 1400, "url": "https://clawhub.ai/skills/cicd-pipeline-generator"},
+        {"name": "GitHub Actions Troubleshooting", "slug": "github-actions-troubleshooting", "author": "irook661", "downloads": 1300, "url": "https://clawhub.ai/skills/github-actions-troubleshooting"},
+        {"name": "GitHub Action Generator", "slug": "gh-action-gen", "author": "branexp", "downloads": 727, "url": "https://clawhub.ai/skills/gh-action-gen"},
+        {"name": "CI-CD", "slug": "ci-cd", "author": "ivangdavila", "downloads": 589, "url": "https://clawhub.ai/skills/ci-cd"},
+        {"name": "Doctorbot CI Validator", "slug": "skill-doctorbot-ci-validator", "author": "bamontejano", "downloads": 379, "url": "https://clawhub.ai/skills/skill-doctorbot-ci-validator"},
+        {"name": "DevOps Bridge", "slug": "devops-bridge", "author": "ariktulcha", "downloads": 334, "url": "https://clawhub.ai/skills/devops-bridge"},
+        {"name": "CI Whisperer", "slug": "martok9803-ci-whisperer", "author": "martok9803", "downloads": 259, "url": "https://clawhub.ai/skills/martok9803-ci-whisperer"},
+        {"name": "GitHub Actions Generator", "slug": "github-actions-generator", "author": "Sunshine-del-ux", "downloads": 0, "url": "https://clawhub.ai/skills/github-actions-generator"}
+      ]
+    },
+    {
+      "name": "Terraform / IaC",
+      "slug": "terraform-iac",
+      "skills_count": 6,
+      "skills": [
+        {"name": "Infrastructure as Code", "slug": "infra-as-code", "author": "gitgoodordietrying", "downloads": 2200, "url": "https://clawhub.ai/skills/infra-as-code"},
+        {"name": "Terraform Engineer", "slug": "terraform-engineer", "author": "Veeramanikandanr48", "downloads": 2100, "url": "https://clawhub.ai/skills/terraform-engineer"},
+        {"name": "Terraform", "slug": "terraform", "author": "ivangdavila", "downloads": 1000, "url": "https://clawhub.ai/skills/terraform"},
+        {"name": "TF Plan Review", "slug": "tf-plan-review", "author": "tkuehnl", "downloads": 257, "url": "https://clawhub.ai/skills/tf-plan-review"},
+        {"name": "TF Module Generator", "slug": "neo-tf-module-generator", "author": "kn79f9mnwqefn4a", "downloads": 158, "url": "https://clawhub.ai/skills/neo-tf-module-generator"},
+        {"name": "Terraform AI Skills", "slug": "terraform-ai-skills", "author": "anmolnagpal", "downloads": 25, "url": "https://clawhub.ai/skills/terraform-ai-skills"}
+      ]
+    },
+    {
+      "name": "监控与可观测性",
+      "slug": "monitoring",
+      "skills_count": 7,
+      "skills": [
+        {"name": "Uptime Kuma", "slug": "uptime-kuma", "author": "mSarheed", "downloads": 3100, "url": "https://clawhub.ai/skills/uptime-kuma"},
+        {"name": "Monitoring", "slug": "monitoring", "author": "ivangdavila", "downloads": 1300, "url": "https://clawhub.ai/skills/monitoring"},
+        {"name": "Server Health Agent", "slug": "server-health-agent", "author": "sanjay-gthb", "downloads": 316, "url": "https://clawhub.ai/skills/server-health-agent"},
+        {"name": "Self Monitor", "slug": "self-monitor", "author": "suryast", "downloads": 277, "url": "https://clawhub.ai/skills/self-monitor"},
+        {"name": "SLA Monitor", "slug": "sla-monitor", "author": "1kalin", "downloads": 160, "url": "https://clawhub.ai/skills/sla-monitor"},
+        {"name": "Infra Watchdog", "slug": "infra-watchdog", "author": "mariusfit", "downloads": 110, "url": "https://clawhub.ai/skills/infra-watchdog"},
+        {"name": "Auto Monitor", "slug": "auto-monitor", "author": "xaiohuangningde", "downloads": 91, "url": "https://clawhub.ai/skills/auto-monitor"}
+      ]
+    },
+    {
+      "name": "SSH 与远程管理",
+      "slug": "ssh-remote",
+      "skills_count": 7,
+      "skills": [
+        {"name": "SSH Essentials", "slug": "ssh-essentials", "author": "Arnarsson", "downloads": 5200, "url": "https://clawhub.ai/skills/ssh-essentials"},
+        {"name": "SSH Tunnel", "slug": "ssh-tunnel", "author": "gitgoodordietrying", "downloads": 2800, "url": "https://clawhub.ai/skills/ssh-tunnel"},
+        {"name": "SSH Exec", "slug": "ssh-exec", "author": "Xejrax", "downloads": 2400, "url": "https://clawhub.ai/skills/ssh-exec"},
+        {"name": "Windows Remote", "slug": "windows-remote", "author": "xiaoyaner0201", "downloads": 1400, "url": "https://clawhub.ai/skills/windows-remote"},
+        {"name": "MCP SSH Manager", "slug": "mcp-ssh-manager", "author": "iMaxTomas", "downloads": 1200, "url": "https://clawhub.ai/skills/mcp-ssh-manager"},
+        {"name": "Security Monitor Deploy", "slug": "security-monitor-deploy", "author": "aiwithabidi", "downloads": 305, "url": "https://clawhub.ai/skills/security-monitor-deploy"},
+        {"name": "Rssh2", "slug": "rssh2", "author": "YKaiXu", "downloads": 53, "url": "https://clawhub.ai/skills/rssh2"}
+      ]
+    },
+    {
+      "name": "云平台",
+      "slug": "cloud-platforms",
+      "skills_count": 8,
+      "skills": [
+        {"name": "AWS Infra", "slug": "aws-infra", "author": "bmdhodl", "downloads": 3400, "url": "https://clawhub.ai/skills/aws-infra"},
+        {"name": "AWS", "slug": "aws", "author": "ivangdavila", "downloads": 1300, "url": "https://clawhub.ai/skills/aws"},
+        {"name": "Azure DevOps", "slug": "azure-devops", "author": "PALs-Software", "downloads": 644, "url": "https://clawhub.ai/skills/azure-devops"},
+        {"name": "AWS Cost Optimizer", "slug": "sovereign-aws-cost-optimizer", "author": "ryudi84", "downloads": 192, "url": "https://clawhub.ai/skills/sovereign-aws-cost-optimizer"},
+        {"name": "AWS CloudWatch", "slug": "aws-cloud-watch", "author": "delbertheihei", "downloads": 43, "url": "https://clawhub.ai/skills/aws-cloud-watch"},
+        {"name": "Spend Analyzer", "slug": "spend-analyzer", "author": "anmolnagpal", "downloads": 25, "url": "https://clawhub.ai/skills/spend-analyzer"},
+        {"name": "IAM Policy Auditor", "slug": "iam-policy-auditor", "author": "anmolnagpal", "downloads": 24, "url": "https://clawhub.ai/skills/iam-policy-auditor"},
+        {"name": "Compliance Analyzer", "slug": "compliance-analyzer", "author": "anmolnagpal", "downloads": 12, "url": "https://clawhub.ai/skills/compliance-analyzer"}
+      ]
+    },
+    {
+      "name": "Linux 服务器",
+      "slug": "linux-server",
+      "skills_count": 5,
+      "skills": [
+        {"name": "Linux", "slug": "linux", "author": "ivangdavila", "downloads": 1400, "url": "https://clawhub.ai/skills/linux"},
+        {"name": "Nginx Config Creator", "slug": "nginx-config-creator", "author": "xieyuanqing", "downloads": 1300, "url": "https://clawhub.ai/skills/nginx-config-creator"},
+        {"name": "Nginx", "slug": "nginx", "author": "ivangdavila", "downloads": 1200, "url": "https://clawhub.ai/skills/nginx"},
+        {"name": "Host Hardening", "slug": "server-host-hardening", "author": "ppiankov", "downloads": 59, "url": "https://clawhub.ai/skills/server-host-hardening"},
+        {"name": "Nginx Proxy Manager", "slug": "nginx-proxy-manager", "author": "mw-slc", "downloads": 27, "url": "https://clawhub.ai/skills/nginx-proxy-manager"}
+      ]
+    },
+    {
+      "name": "部署与发布",
+      "slug": "deployment",
+      "skills_count": 6,
+      "skills": [
+        {"name": "Vercel Deploy", "slug": "vercel-deploy", "author": "nightfullstar", "downloads": 2300, "url": "https://clawhub.ai/skills/vercel-deploy"},
+        {"name": "Dokploy", "slug": "dokploy", "author": "JoshuaRileyDev", "downloads": 2200, "url": "https://clawhub.ai/skills/dokploy"},
+        {"name": "Deploy", "slug": "deploy", "author": "ivangdavila", "downloads": 915, "url": "https://clawhub.ai/skills/deploy"},
+        {"name": "Railway Deploy", "slug": "railway-deploy", "author": "dbanys", "downloads": 662, "url": "https://clawhub.ai/skills/railway-deploy"},
+        {"name": "ESXi Debian Deploy", "slug": "openbot-esxi", "author": "cepheiden", "downloads": 279, "url": "https://clawhub.ai/skills/openbot-esxi"},
+        {"name": "Deploy Pilot", "slug": "clawhub-skill-deploy-pilot", "author": "mariusfit", "downloads": 84, "url": "https://clawhub.ai/skills/clawhub-skill-deploy-pilot"}
+      ]
+    },
+    {
+      "name": "安全运维",
+      "slug": "security",
+      "skills_count": 4,
+      "skills": [
+        {"name": "Security Monitor", "slug": "security-monitor", "author": "chandrasekar-r", "downloads": 4600, "url": "https://clawhub.ai/skills/security-monitor"},
+        {"name": "CISO", "slug": "ciso", "author": "ivangdavila", "downloads": 374, "url": "https://clawhub.ai/skills/ciso"},
+        {"name": "Agent Security Ops", "slug": "agent-security-ops", "author": "TheAgentWire", "downloads": 272, "url": "https://clawhub.ai/skills/agent-security-ops"},
+        {"name": "Government Cybersecurity", "slug": "gov-cybersecurity", "author": "martc03", "downloads": 62, "url": "https://clawhub.ai/skills/gov-cybersecurity"}
+      ]
+    },
+    {
+      "name": "Ansible 自动化",
+      "slug": "ansible-automation",
+      "skills_count": 1,
+      "skills": [
+        {"name": "Ansible", "slug": "ansible", "author": "ivangdavila", "downloads": 838, "url": "https://clawhub.ai/skills/ansible"}
+      ]
+    },
+    {
+      "name": "DevOps 综合",
+      "slug": "devops-general",
+      "skills_count": 11,
+      "skills": [
+        {"name": "GitFlow", "slug": "gitflow", "author": "okoddcat", "downloads": 3000, "url": "https://clawhub.ai/skills/gitflow"},
+        {"name": "Senior DevOps", "slug": "senior-devops", "author": "alirezarezvani", "downloads": 2900, "url": "https://clawhub.ai/skills/senior-devops"},
+        {"name": "DevOps", "slug": "devops", "author": "ivangdavila", "downloads": 1800, "url": "https://clawhub.ai/skills/devops"},
+        {"name": "Azure DevOps", "slug": "azure-devops", "author": "PALs-Software", "downloads": 644, "url": "https://clawhub.ai/skills/azure-devops"},
+        {"name": "Evolve", "slug": "evolve", "author": "Delkoman88", "downloads": 466, "url": "https://clawhub.ai/skills/evolve"},
+        {"name": "DevOps Bridge", "slug": "devops-bridge", "author": "ariktulcha", "downloads": 334, "url": "https://clawhub.ai/skills/devops-bridge"},
+        {"name": "Server Health Agent", "slug": "server-health-agent", "author": "sanjay-gthb", "downloads": 316, "url": "https://clawhub.ai/skills/server-health-agent"},
+        {"name": "Cloud DevOps", "slug": "cloud-devops", "author": "0xameer", "downloads": 279, "url": "https://clawhub.ai/skills/cloud-devops"},
+        {"name": "Zadig DevOps", "slug": "zadig", "author": "lilianzhu", "downloads": 105, "url": "https://clawhub.ai/skills/zadig"},
+        {"name": "Boss", "slug": "boss-skill", "author": "echoVic", "downloads": 102, "url": "https://clawhub.ai/skills/boss-skill"},
+        {"name": "God Mode Skill", "slug": "god-mode-skill", "author": "wetzja04-dot", "downloads": 51, "url": "https://clawhub.ai/skills/god-mode-skill"}
+      ]
+    }
+  ]
+}
